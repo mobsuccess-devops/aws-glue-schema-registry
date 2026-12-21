@@ -5,7 +5,7 @@
 anywhere Flink takes one — a Kafka source or sink, a Kinesis connector, a file format.
 
 **Flink 1.20.x (LTS).** The catalog pins `org.apache.flink:flink-avro` and
-`org.apache.flink:flink-streaming-java` at 1.20.5, and the module is built and tested
+`org.apache.flink:flink-streaming-java` at 1.20.6, and the module is built and tested
 against that line. Flink is not bundled: `flink-avro` is an `api` dependency and
 `flink-streaming-java` is `compileOnly`, so the version a job runs is the cluster's own.
 

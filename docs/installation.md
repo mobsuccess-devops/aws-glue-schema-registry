@@ -139,7 +139,7 @@ from `gradle/libs.versions.toml`, which is the single source of truth for the bu
 | AWS SDK for Java v2 | 2.53.1       | Imported as a BOM, so the whole SDK moves together.                                                                                                                               |
 | MSK IAM auth        | 2.3.7        | `schema-registry-serde-msk-iam` only.                                                                                                                                             |
 | SLF4J               | 2.0.x        | `slf4j-api`; the API only, never a binding. See below.                                                                                                                            |
-| Apache Flink        | 1.20.5 (LTS) | `flink-avro`, `flink-streaming-java`. Declared, not bundled: a job runs the cluster's Flink. See below.                                                                           |
+| Apache Flink        | 1.20.6 (LTS) | `flink-avro`, `flink-streaming-java`. Declared, not bundled: a job runs the cluster's Flink. See below.                                                                           |
 
 The Flink connector was inherited pinned to Flink 1.12.2 with `flink-streaming-java_2.11`, a
 Scala 2.11 coordinate Flink stopped publishing after 1.14. It now targets **Flink 1.20.x**, the
