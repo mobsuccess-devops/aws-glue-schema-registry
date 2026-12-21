@@ -4,7 +4,7 @@
 # reason to move them — a security fix, most often — and `git diff eed1506` still shows
 # every such deviation.
 [versions]
-awsSdkV2 = "2.59.2"
+awsSdkV2 = "2.60.0"
 mskIamAuth = "2.4.0"
 kafka = "3.9.2"
 avro = "1.12.1"
